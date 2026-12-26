@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pencil Mechs: Hand-Drawn 3D Mech Combat</title>
+<meta name="claude:search" content="Pencil Mechs: a playable 3D walking-robot combat game drawn as a colored-pencil illustration on squared notebook paper. Nine missions, three mechs, destructible buildings, mouse and keyboard.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Walk out in a giant robot built from a pencil sharpener, stapler or typewriter. A free 3D mech combat game drawn in colored pencil, playable in your browser.">
+<meta name="author" content="vanthao03596">
+<meta name="application-name" content="Pencil Mechs">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f6eddb">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://vanthao03596.github.io/pencil-mechs/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pencil Mechs">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://vanthao03596.github.io/pencil-mechs/">
+<meta property="og:title" content="Pencil Mechs: Hand-Drawn 3D Mech Combat">
+<meta property="og:description" content="Walk out in a giant robot built from a pencil sharpener, stapler or typewriter. A free 3D mech combat game drawn in colored pencil, playable in your browser.">
+<meta property="og:image" content="https://vanthao03596.github.io/pencil-mechs/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three walking mechs built from a blue pencil sharpener, a green stapler and a teal typewriter cross a town square, drawn in colored pencil, with the Pencil Mechs logo">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pencil Mechs: Hand-Drawn 3D Mech Combat">
+<meta name="twitter:description" content="Walk out in a giant robot built from a pencil sharpener, stapler or typewriter. A free 3D mech combat game drawn in colored pencil, playable in your browser.">
+<meta name="twitter:image" content="https://vanthao03596.github.io/pencil-mechs/share.jpg">
+<meta name="twitter:image:alt" content="Three walking mechs built from a blue pencil sharpener, a green stapler and a teal typewriter cross a town square, drawn in colored pencil, with the Pencil Mechs logo">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Pencil Mechs",
+  "url": "https://vanthao03596.github.io/pencil-mechs/",
+  "image": "https://vanthao03596.github.io/pencil-mechs/share.jpg",
+  "description": "Walk out in a giant robot built from a pencil sharpener, stapler or typewriter. A free 3D mech combat game drawn in colored pencil, playable in your browser.",
+  "genre": ["Action", "Mech combat", "Third-person shooter"],
+  "playMode": "SinglePlayer",
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires WebGL 2, a mouse and a keyboard",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-26",
+  "author": { "@type": "Person", "name": "vanthao03596", "url": "https://github.com/vanthao03596" },
+  "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+}
+</script>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#f6eddb;user-select:none;-webkit-user-select:none}
+#stage{position:fixed;inset:0}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stage.play{cursor:none}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="gl"></canvas><canvas id="ui"></canvas></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
